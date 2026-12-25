@@ -4,8 +4,13 @@
   "quantity": 0.0,
   "trades": 0,
   "equity": 1000.0,
-  "updated": "2026-12-25T01:32:29.606398+00:00",
-  "ai": null,
-  "ai_status": "DeepSeek error: HTTPError",
+  "updated": "2026-12-25T01:41:45.222946+00:00",
+  "ai": {
+    "coin": "BTC",
+    "confidence": 0.62,
+    "reason": "BTC shows the strongest volume and a solid 4.88% gain, leading the supplied snapshot with broad positive momentum across majors.",
+    "risk": "Momentum may be extended after a sharp move; a pullback could quickly reverse gains."
+  },
+  "ai_status": "DeepSeek market snapshot analysis",
   "last_action": "HOLD"
 }
