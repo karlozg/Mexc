@@ -4,7 +4,7 @@
   "quantity": 0.0,
   "trades": 0,
   "equity": 1000.0,
-  "updated": "2026-12-25T01:31:41.287467+00:00",
+  "updated": "2026-12-25T01:32:29.606398+00:00",
   "ai": null,
   "ai_status": "DeepSeek error: HTTPError",
   "last_action": "HOLD"
