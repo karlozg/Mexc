@@ -4,12 +4,12 @@
   "quantity": 0.0,
   "trades": 0,
   "equity": 1000.0,
-  "updated": "2026-12-25T08:00:01.344917+00:00",
+  "updated": "2026-12-25T15:39:23.345178+00:00",
   "ai": {
     "coin": "BTC",
     "confidence": 0.62,
-    "reason": "BTC leads the snapshot with the highest volume and strongest 24h gain (+4.31%), showing broad market strength across all listed coins.",
-    "risk": "Momentum-driven rally could reverse; BTC volatility and macro sentiment remain key risks."
+    "reason": "BTC is the only supplied coin with flat-to-slightly-positive change (0.0001) while all others are negative, and it has the highest volume, suggesting relative strength.",
+    "risk": "Broad market weakness and low BTC volatility could precede a pullback; snapshot lacks trend context."
   },
   "ai_status": "DeepSeek market snapshot analysis",
   "last_action": "HOLD"
