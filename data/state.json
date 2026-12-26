@@ -4,12 +4,12 @@
   "quantity": 0.0,
   "trades": 0,
   "equity": 1000.0,
-  "updated": "2026-12-25T20:54:20.289148+00:00",
+  "updated": "2026-12-26T01:01:53.380609+00:00",
   "ai": {
     "coin": "BTC",
     "confidence": 0.62,
-    "reason": "BTC leads with highest volume and a 1.99% gain, showing broad positive momentum across most coins.",
-    "risk": "Momentum may be overextended; LTC's -2.31% drop signals possible divergence and pullback risk."
+    "reason": "BTC shows the strongest positive change (+1.03%) among high-volume coins, with the largest volume in the snapshot, indicating broad market leadership.",
+    "risk": "Momentum is modest and could reverse; crypto remains volatile with no news context provided."
   },
   "ai_status": "DeepSeek market snapshot analysis",
   "last_action": "HOLD"
