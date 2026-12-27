@@ -4,12 +4,12 @@
   "quantity": 0.0,
   "trades": 0,
   "equity": 1000.0,
-  "updated": "2026-12-27T15:45:07.662922+00:00",
+  "updated": "2026-12-27T20:13:10.149337+00:00",
   "ai": {
     "coin": "BTC",
     "confidence": 0.62,
-    "reason": "BTC shows the highest volume and a positive 1.05% change, leading broad market strength with ETH, SOL, and LTC also up.",
-    "risk": "Momentum is modest and could reverse; XRP, DOGE, and ADA are slightly negative, signaling mixed breadth."
+    "reason": "BTC leads the snapshot with the highest volume and a +1.38% change, showing broad positive momentum across majors (ETH +1.7%, SOL +1.21%, BNB +0.81%).",
+    "risk": "Momentum is modest and could reverse; BTC's high price and volume concentration mean any market-wide pullback would hit it hardest."
   },
   "ai_status": "DeepSeek market snapshot analysis",
   "last_action": "HOLD"
