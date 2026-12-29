@@ -4,12 +4,12 @@
   "quantity": 0.0,
   "trades": 0,
   "equity": 1000.0,
-  "updated": "2026-12-28T17:03:13.004486+00:00",
+  "updated": "2026-12-29T01:04:55.426499+00:00",
   "ai": {
     "coin": "BTC",
-    "confidence": 0.62,
-    "reason": "BTC has the highest volume and the smallest decline (-2.58%) among supplied coins, showing relative strength in a broad market selloff.",
-    "risk": "All coins are negative; continued market-wide downside could pressure BTC despite relative outperformance."
+    "confidence": 0.55,
+    "reason": "BTC shows the smallest decline (-0.76%) among supplied coins with the highest volume, indicating relative strength in a broadly negative market.",
+    "risk": "All coins are down; market-wide weakness could extend losses despite BTC's relative resilience."
   },
   "ai_status": "DeepSeek market snapshot analysis",
   "last_action": "HOLD"
