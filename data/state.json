@@ -4,12 +4,12 @@
   "quantity": 0.0,
   "trades": 0,
   "equity": 1000.0,
-  "updated": "2026-12-29T16:40:31.445644+00:00",
+  "updated": "2026-12-29T22:27:38.679439+00:00",
   "ai": {
     "coin": "BTC",
     "confidence": 0.55,
-    "reason": "BTC has the highest volume and liquidity in the snapshot, with only a modest -0.58% change, suggesting relative stability versus sharper decliners like DOGE and XRP.",
-    "risk": "Mild negative momentum and broad market softness could extend losses; low volatility may also mean limited upside."
+    "reason": "BTC has the deepest liquidity and smallest decline among majors (-0.74%), suggesting relative stability versus ETH/XRP/DOGE weakness.",
+    "risk": "Broad market is mostly red; BTC could follow further downside if selling accelerates."
   },
   "ai_status": "DeepSeek market snapshot analysis",
   "last_action": "HOLD"
