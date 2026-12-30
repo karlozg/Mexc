@@ -4,12 +4,12 @@
   "quantity": 0.0,
   "trades": 0,
   "equity": 1000.0,
-  "updated": "2026-12-30T10:33:11.742156+00:00",
+  "updated": "2026-12-30T18:03:12.611522+00:00",
   "ai": {
     "coin": "BTC",
-    "confidence": 0.55,
-    "reason": "BTC has the highest volume and near-flat positive change, showing relative stability versus mixed altcoin moves.",
-    "risk": "Low volatility but limited upside; momentum is weak and altcoin weakness could drag BTC down."
+    "confidence": 0.62,
+    "reason": "BTC shows the highest volume and a modest positive change (+0.9%), indicating relative strength versus most alts in the snapshot.",
+    "risk": "Momentum is mild and snapshot-only; a reversal could quickly erase gains."
   },
   "ai_status": "DeepSeek market snapshot analysis",
   "last_action": "HOLD"
