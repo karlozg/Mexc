@@ -4,12 +4,12 @@
   "quantity": 0.0,
   "trades": 0,
   "equity": 1000.0,
-  "updated": "2027-01-01T16:50:43.933702+00:00",
+  "updated": "2027-01-01T22:38:35.918700+00:00",
   "ai": {
-    "coin": "SOL",
-    "confidence": 0.62,
-    "reason": "SOL shows the strongest combination of positive momentum (+2.34%) and high volume among gainers, while BTC is flat/slightly negative.",
-    "risk": "Broad altcoin rally may be fragile; SOL is volatile and could reverse if BTC weakens."
+    "coin": "CASH",
+    "confidence": 0.72,
+    "reason": "All 10 supplied coins are negative on the snapshot, with BTC -3.85% and DOGE -4.69% leading declines; broad synchronized weakness favors cash over any listed asset.",
+    "risk": "Short-term oversold bounce possible after broad selloff; holding cash risks missing a sharp reversal."
   },
   "ai_status": "DeepSeek market snapshot analysis",
   "last_action": "HOLD"
