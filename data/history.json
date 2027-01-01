@@ -184,5 +184,11 @@
     "action": "HOLD",
     "equity": 1000.0,
     "coin": null
+  },
+  {
+    "time": "2027-01-01T08:18:07.525864+00:00",
+    "action": "HOLD",
+    "equity": 1000.0,
+    "coin": null
   }
 ]
