@@ -4,12 +4,12 @@
   "quantity": 0.0,
   "trades": 0,
   "equity": 1000.0,
-  "updated": "2027-01-01T22:38:35.918700+00:00",
+  "updated": "2027-01-02T02:56:27.486799+00:00",
   "ai": {
     "coin": "CASH",
-    "confidence": 0.72,
-    "reason": "All 10 supplied coins are negative on the snapshot, with BTC -3.85% and DOGE -4.69% leading declines; broad synchronized weakness favors cash over any listed asset.",
-    "risk": "Short-term oversold bounce possible after broad selloff; holding cash risks missing a sharp reversal."
+    "confidence": 0.7,
+    "reason": "All 10 supplied coins are down 2.5-5.2% with no positive momentum; broad synchronized selloff favors holding cash.",
+    "risk": "Short-term oversold bounce possible after sharp declines, risking missed upside."
   },
   "ai_status": "DeepSeek market snapshot analysis",
   "last_action": "HOLD"
